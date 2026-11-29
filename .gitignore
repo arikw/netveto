@@ -1,0 +1,13 @@
+/target
+/.cargo-home
+CLAUDE.local.md
+/.build-tmp
+/dist
+/private
+/.spike
+/.playwright-mcp
+# Private: notes for the AI assistant, plans, drafts and skills stay on this machine.
+CLAUDE.md
+/docs/
+/design/
+/.claude/

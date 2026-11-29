@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetVeto</title>
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#19202A" media="(prefers-color-scheme: dark)">
+<style>
+/* Shown until the screen draws (app.js clears it). */
+#app[data-loading] { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #F3F5F8; }
+#app[data-loading] .spin { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #DDE2E9; border-top-color: #1D4ED8; animation: spin .8s linear infinite; }
+@media (prefers-color-scheme: dark) { #app[data-loading] { background: #11161D; } #app[data-loading] .spin { border-color: #2C3644; border-top-color: #6EA0FF; } }
+@media (prefers-reduced-motion: reduce) { #app[data-loading] .spin { animation-duration: 2.4s; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<link rel="stylesheet" href="app.css">
+<script src="vendor/preact.min.js" defer></script>
+<script src="ports.js" defer></script>
+<script src="i18n-en.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="settings">
+<div id="app" data-loading><div class="spin" role="status" aria-label="Loading"></div></div>
+</body>
+</html>
