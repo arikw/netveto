@@ -1774,6 +1774,7 @@ impl Engine {
                 .collect();
             serde_json::json!({
                 "now": now,
+                "version": env!("CARGO_PKG_VERSION"),
                 "protecting": s.protecting,
                 "protectionOn": s.store.protection_on,
                 "pausedUntil": s.paused_until,

@@ -2177,7 +2177,9 @@ function settingsPage() {
           h('div', { style: 'display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 300px' },
             h('h2', { style: 'font-size:17px' }, tx('הסרה מהמחשב')),
             h('span', { class: 'muted small' }, tx('השירות והאייקון יוסרו, וחומת האש של Windows תחזור למצב שהיה לפני ההתקנה. החוקים שלך נשמרים, למקרה שתתקין שוב.'))),
-          h('button', { class: 'btn', onclick: () => HOST && HOST.postMessage(JSON.stringify({ type: 'uninstall' })) }, tx('הסר את NetVeto…'))))));
+          h('button', { class: 'btn', onclick: () => HOST && HOST.postMessage(JSON.stringify({ type: 'uninstall' })) }, tx('הסר את NetVeto…'))),
+        // Which version is installed (for bug reports).
+        state && state.version ? h('div', { class: 'muted small', dir: 'ltr', style: 'text-align:' + PAGE_START }, 'NetVeto ' + state.version) : null)));
   }
   window.redrawScreen = render;
   follow(poll);

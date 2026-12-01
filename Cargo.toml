@@ -1,6 +1,6 @@
 [package]
 name = "netveto"
-version = "0.2.0"
+version = "0.9.0"
 edition = "2021"
 description = "NetVeto: an interactive firewall for Windows. Asks before a program reaches the network."
 license = "GPL-3.0-or-later"
