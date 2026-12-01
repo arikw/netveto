@@ -7,6 +7,8 @@ A new program is blocked first. A window asks whether to allow or block it: the 
 only a particular server, address or port; for a minute, an hour, until restart, or always. From
 then on the firewall answers by itself.
 
+<p align="center"><img src=".github/screenshots/question.png" width="480" alt="The question window: a program wants to connect; allow or block it, always or for a while, or decide per destination"></p>
+
 ## Features
 
 - **Questions as they happen**, outgoing and incoming, with the program's signature, the server's
@@ -22,6 +24,20 @@ then on the firewall answers by itself.
   explanation by Claude. Each needs your own key.
 - **Import** of rules from ESET's settings file, and export/import of your own rules.
 - **English and Hebrew**, left to right and right to left.
+
+## Screenshots
+
+**Programs and rules:** what each program may do, in plain words, and the choice for everything else.
+
+<img src=".github/screenshots/rules.png" alt="Programs and rules: the list of programs with their status, and one program's rules">
+
+**Connection log:** every connection, its direction, and why it was allowed or blocked.
+
+<img src=".github/screenshots/log.png" alt="Connection log: time, decision, direction, program, server and address, kind, and the reason">
+
+**Now:** what is waiting, temporary rules, and what was blocked in the last few minutes.
+
+<img src=".github/screenshots/now.png" alt="Now: a program waiting for a decision, active temporary rules, and recent blocks">
 
 ## How it works
 
