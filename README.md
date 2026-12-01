@@ -1,13 +1,13 @@
 # NetVeto
 
+<p align="center"><img src=".github/netveto-banner.png" alt="NetVeto: an interactive firewall for Windows. Asks before a program reaches the network, and remembers your answers."></p>
+
 An interactive firewall for Windows: it asks you each time a program tries to reach the network,
 and remembers your answers.
 
 A new program is blocked first. A window asks whether to allow or block it: the whole program, or
 only a particular server, address or port; for a minute, an hour, until restart, or always. From
 then on the firewall answers by itself.
-
-<p align="center"><img src=".github/screenshots/question.png" width="480" alt="The question window: a program wants to connect; allow or block it, always or for a while, or decide per destination"></p>
 
 ## Features
 
@@ -26,6 +26,10 @@ then on the firewall answers by itself.
 - **English and Hebrew**, left to right and right to left.
 
 ## Screenshots
+
+**The question:** a program wants to connect. Allow or block it, always or for a while, or decide per destination.
+
+<p align="center"><img src=".github/screenshots/question.png" width="480" alt="The question window: a program wants to connect; allow or block it, always or for a while, or decide per destination"></p>
 
 **Programs and rules:** what each program may do, in plain words, and the choice for everything else.
 
