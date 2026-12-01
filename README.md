@@ -1,6 +1,6 @@
 # NetVeto
 
-<p align="center"><img src=".github/netveto-banner.png" alt="NetVeto: an interactive firewall for Windows. Asks before a program reaches the network, and remembers your answers."></p>
+<p align="center"><img src=".github/netveto-banner.png" alt="NetVeto: an interactive firewall for Windows"></p>
 
 An interactive firewall for Windows: it asks you each time a program tries to reach the network,
 and remembers your answers.
